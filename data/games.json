@@ -869,5 +869,20 @@
     "vods": [],
     "challenge": null,
     "cover": "/images/covers/pasted-image-1794741164606.png"
+  },
+  {
+    "id": "resident-evil",
+    "title": "Resident Evil",
+    "genre": "Survival Horror, Horror, Puzzle",
+    "hue": 260,
+    "motif": "",
+    "status": "completato",
+    "completed": "2026-11-21",
+    "rating": 4,
+    "review": "Resident Evil mi ha sorpreso parecchio! Nonostante il gioco originale risalga al 1996, ben 30 anni fa, la versione HD del remake è ancora oggi godibilissima.\n\nLa villa Spencer è sicuramente uno degli aspetti che ho apprezzato di più. Esplorare le stanze, risolvere enigmi e trovare nuove chiavi è davvero soddisfacente. Mi è piaciuta anche la gestione delle risorse: munizioni, cure e persino salvataggi limitati rendono ogni scelta importante. E quando finisci i nastri... PORCA VACCA, CHE ANSIETTA!\n\nCerto, alcune meccaniche sono invecchiate, soprattutto i movimenti, le telecamere fisse e la gestione dell'inventario. Ma sono difetti sui quali riesco tranquillamente a chiudere un occhio, considerando quanto il gioco riesca ancora a coinvolgere.\n\nUna bellissima esperienza survival horror, che dimostra come non servano mille meccaniche moderne per divertirsi. Bastano una villa piena di misteri, qualche zombie e la paura di aprire la porta sbagliata. Me la sono proprio sguazzata!",
+    "vod": "https://youtu.be/OqSZN_8qCxQ",
+    "vods": [],
+    "challenge": null,
+    "cover": "/images/covers/pasted-image-1795344734225.png"
   }
 ]
