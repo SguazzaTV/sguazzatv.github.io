@@ -899,5 +899,20 @@
     "vods": [],
     "challenge": null,
     "cover": "/images/covers/pasted-image-1795855736998.png"
+  },
+  {
+    "id": "resident-evil-0",
+    "title": "Resident Evil 0",
+    "genre": "Survival Horror, Horror, Puzzle",
+    "hue": 260,
+    "motif": "",
+    "status": "in_corso",
+    "completed": "",
+    "rating": null,
+    "review": "",
+    "vod": "https://youtu.be/AkqdkUO3NCc",
+    "vods": [],
+    "challenge": null,
+    "cover": "/images/covers/pasted-image-1795855812808.png"
   }
 ]
