@@ -884,5 +884,20 @@
     "vods": [],
     "challenge": null,
     "cover": "/images/covers/pasted-image-1795344734225.png"
+  },
+  {
+    "id": "lies-of-p-overture",
+    "title": "Lies of P: Overture",
+    "genre": "Soulslike, Action RPG, Dark Fantasy, DLC",
+    "hue": 260,
+    "motif": "",
+    "status": "completato",
+    "completed": "2026-11-25",
+    "rating": 4,
+    "review": "Lies of P: Overture è stato un DLC decisamente altalenante. I primi capitoli mi hanno veramente deluso, soprattutto per quanto riguarda i boss: combattimenti poco memorabili, privi di carattere e che non mi hanno lasciato praticamente nulla.\n\nVerso la metà dell'avventura, però, il gioco cambia marcia, e anche parecchio! La qualità dell'esperienza cresce sensibilmente e finalmente ho iniziato a godermi davvero il DLC.\n\nA livello narrativo, trovo molto interessante la scelta di tornare nel passato di Krat, approfondendo personaggi ed eventi del gioco base e dando maggiore significato alla storia originale.\n\nNel complesso, una bella espansione, ma non sempre all'altezza delle aspettative. Peccato per quella prima parte così deludente, perché la seconda metà dimostra quanto potenziale avesse realmente Overture.",
+    "vod": "https://youtu.be/apwUVbQi1J0",
+    "vods": [],
+    "challenge": null,
+    "cover": "/images/covers/pasted-image-1795855736998.png"
   }
 ]
