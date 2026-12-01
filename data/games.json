@@ -914,5 +914,20 @@
     "vods": [],
     "challenge": null,
     "cover": "/images/covers/pasted-image-1795855812808.png"
+  },
+  {
+    "id": "stonemachia",
+    "title": "Stonemachia",
+    "genre": "Soulslike, Action RPG, Dark Fantasy, Indie",
+    "hue": 260,
+    "motif": "",
+    "status": "in_corso",
+    "completed": "",
+    "rating": null,
+    "review": "",
+    "vod": "https://youtu.be/TuZaJdrH6zQ",
+    "vods": [],
+    "challenge": null,
+    "cover": "/images/covers/pasted-image-1796136491687.png"
   }
 ]
