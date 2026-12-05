@@ -929,5 +929,20 @@
     "vods": [],
     "challenge": null,
     "cover": "/images/covers/pasted-image-1796136776030.png"
+  },
+  {
+    "id": "hollow-knight",
+    "title": "Hollow Knight",
+    "genre": "Metroidvania, Action Adventure, Platform, Indie",
+    "hue": 260,
+    "motif": "",
+    "status": "in_corso",
+    "completed": "",
+    "rating": null,
+    "review": "",
+    "vod": "https://youtu.be/q9zkhlQTe7M",
+    "vods": [],
+    "challenge": null,
+    "cover": "/images/covers/pasted-image-1796458126576.png"
   }
 ]
