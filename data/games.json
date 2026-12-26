@@ -959,5 +959,20 @@
     "vods": [],
     "challenge": null,
     "cover": "/images/covers/pasted-image-1797877858041.png"
+  },
+  {
+    "id": "resident-evil-2-remake",
+    "title": "Resident Evil 2 Remake",
+    "genre": "",
+    "hue": 260,
+    "motif": "",
+    "status": "completato",
+    "completed": "2026-12-24",
+    "rating": 4.5,
+    "review": "Resident Evil 2 Remake è un esempio di come si dovrebbe realizzare un remake. Riesce a modernizzare un classico senza perdere quella sensazione di ansia e vulnerabilità tipica dei primi Resident Evil.\n\nLa stazione di polizia è semplicemente fantastica. Esplorare le stanze, trovare le chiavi, risolvere gli enigmi e capire come gestire le munizioni rende ogni scelta importante, soprattutto in modalità Hardcore. E poi c'è Mr. X, che con due passi nei corridoi riesce a metterti più ansia di un esercito di zombie. PORCA VACCA!\n\nHo apprezzato la possibilità di vivere la storia attraverso Leon e Claire, anche se avrei preferito che le due campagne fossero più differenziate, soprattutto negli enigmi e in alcune sezioni già affrontate.\n\nGraficamente e tecnicamente è ancora oggi un gran bel gioco, con un ottimo equilibrio tra horror, esplorazione e combattimenti. Un survival horror che consiglio assolutamente e che merita quasi il massimo dei voti.",
+    "vod": "https://www.youtube.com/playlist?list=PLbMzzXB7BWeU",
+    "vods": [],
+    "challenge": null,
+    "cover": "/images/covers/pasted-image-1798305665987.png"
   }
 ]
