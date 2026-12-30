@@ -974,5 +974,20 @@
     "vods": [],
     "challenge": null,
     "cover": "/images/covers/pasted-image-1798305665987.png"
+  },
+  {
+    "id": "resident-evil-3",
+    "title": "Resident Evil 3",
+    "genre": "Survival Horror, Action, Third-Person Shooter",
+    "hue": 260,
+    "motif": "",
+    "status": "completato",
+    "completed": "2026-12-28",
+    "rating": 4,
+    "review": "Resident Evil 3 mi è piaciuto parecchio! Ho apprezzato la direzione più action rispetto ai capitoli precedenti, il ritmo dell'avventura e un gameplay decisamente più dinamico.\n\nL'unica vera pecca, per quanto mi riguarda, è stata la gestione del Nemesis. Il primo combattimento? Bellissimo. Il secondo? Bellissimo. Al terzo ho iniziato a pensare: \"Minchia, ancora?\". Andando avanti, la sensazione di affrontare continuamente lo stesso nemico ha finito per togliere carattere e spettacolarità agli scontri.\n\nPeccato, perché inizialmente il Nemesis riesce a trasmettere parecchia tensione, ma a forza di riproporlo perde inevitabilmente parte del suo fascino.\n\nAl di là di questo, un gran bel gioco. Breve, intenso, divertente e con una componente action che personalmente ho apprezzato molto. Me lo sono proprio sguazzato!",
+    "vod": "https://www.youtube.com/playlist?list=PLK7vBruQGh5Q",
+    "vods": [],
+    "challenge": null,
+    "cover": "/images/covers/pasted-image-1798644906562.png"
   }
 ]
